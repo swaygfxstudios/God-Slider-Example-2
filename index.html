@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cinematic Scroll Reveal</title>
+<title>Soldier Transformation - Cinematic Scroll Reveal</title>
 <style>
 /* Reset and container setup */
 * {
@@ -16,6 +16,7 @@ html, body {
     width: 100%;
     background: black;
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    overflow-x: hidden;
 }
 
 /* Main cinematic section */
@@ -240,8 +241,8 @@ html {
 <section class="cinematic-section" id="cinematic-section">
     <div class="cinematic-viewport" id="cinematic-viewport">
         <div class="image-container">
-            <img src="https://media.sellfy.store/images/PXXhbh0L/HlDe/ferbo_before.jpg" alt="Before" id="before-img">
-            <img src="https://media.sellfy.store/images/PXXhbh0L/M18J/ferbo_after.jpg" class="after-image" alt="After" id="after-img">
+            <img src="https://media.sellfy.store/images/PXXhbh0L/El3m/soldier_before.jpg" alt="Before" id="before-img">
+            <img src="https://media.sellfy.store/images/PXXhbh0L/79n3/soldier_after.jpg" class="after-image" alt="After" id="after-img">
         </div>
         
         <div class="cinematic-text" id="cinematic-text">
@@ -473,12 +474,12 @@ html {
         const link1 = document.createElement('link');
         link1.rel = 'preload';
         link1.as = 'image';
-        link1.href = 'https://media.sellfy.store/images/PXXhbh0L/HlDe/ferbo_before.jpg';
+        link1.href = 'https://media.sellfy.store/images/PXXhbh0L/El3m/soldier_before.jpg';
         
         const link2 = document.createElement('link');
         link2.rel = 'preload';
         link2.as = 'image';
-        link2.href = 'https://media.sellfy.store/images/PXXhbh0L/M18J/ferbo_after.jpg';
+        link2.href = 'https://media.sellfy.store/images/PXXhbh0L/79n3/soldier_after.jpg';
         
         document.head.appendChild(link1);
         document.head.appendChild(link2);
